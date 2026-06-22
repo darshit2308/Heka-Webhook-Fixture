@@ -1,0 +1,13 @@
+version: 1
+contributor_identity:
+  mode: warn        # Options: warn | enforce | disabled
+  trusted_issuers:
+    - did:hedera:testnet:your_issuer_did_here
+  required_credentials:
+    - GithubContributorCredential
+  accepted_did_methods:
+    - did:hedera
+    - did:key
+  grace_period:
+    enabled: true
+    days: 14
